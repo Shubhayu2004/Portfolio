@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shubhayu Sarkar — AI/ML Engineer portfolio. Systems builder, research developer." />
+  <title>Shubhayu Sarkar · AI/ML Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="nav" id="top">
+    <a href="#top" class="nav__brand">
+      <span class="nav__avatar" aria-hidden="true"></span>
+      <span class="nav__name">Shubhayu Sarkar</span>
+      <span class="nav__role">AI/ML Engineer</span>
+    </a>
+    <button class="nav__menu" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav__drawer" id="navDrawer" aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#works">Works</a>
+      <a href="#experience">Experience</a>
+      <a href="#github">GitHub</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__content">
+        <p class="hero__tag terminal-blink">// initializing portfolio.sys</p>
+        <h1 class="hero__title">
+          <span class="hero__title-line">Shubhayu</span>
+          <span class="hero__title-line hero__title-line--accent">Sarkar</span>
+        </h1>
+        <p class="hero__subtitle">AI/ML Engineer · Systems Builder · Research Developer</p>
+        <p class="hero__bio">
+          Building intelligent systems at the intersection of machine learning,
+          NLP, and real-world data — from forest-fire prediction to voice-controlled
+          AI assistants.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="#" class="btn btn--secondary" download>Download Resume</a>
+        </div>
+        <div class="hero__social">
+          <a href="https://github.com" class="icon-btn" aria-label="GitHub" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.36-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A8.34 8.34 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://linkedin.com" class="icon-btn" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="mailto:hello@shubhayu.dev" class="icon-btn" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="0"/><path d="M2 4l10 9 10-9"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__frame">
+          <div class="hero__portrait halftone" role="img" aria-label="Portrait of Shubhayu Sarkar"></div>
+          <div class="hero__status">
+            <span class="hero__status-dot"></span>
+            Available for work
+          </div>
+        </div>
+        <div class="terminal-window terminal-window--hero">
+          <div class="terminal-window__bar">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--yellow"></span>
+            <span class="dot dot--green"></span>
+            <span class="terminal-window__title">~/shubhayu</span>
+          </div>
+          <pre class="terminal-window__body"><code><span class="t-prompt">$</span> whoami
+<span class="t-out">shubhayu@ml-engine</span>
+<span class="t-prompt">$</span> cat skills.txt
+<span class="t-out">python · tensorflow · nlp · pytorch</span>
+<span class="t-prompt">$</span> <span class="t-cursor">_</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section section--dark" id="projects">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__label">// Featured Projects</span>
+          <h2 class="section__title section__title--pixel">AI &amp; ML Systems</h2>
+        </header>
+        <div class="projects-grid">
+          <article class="project-card project-card--featured">
+            <div class="project-card__thumb project-card__thumb--memes halftone">
+              <img class="project-card__img" alt="Meme sentiment analysis — stock image" loading="lazy"
+                src="https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=1600&q=70"
+                onerror="this.style.display='none';" />
+            </div>
+            <div class="project-card__body">
+              <h3>Sentiment Analysis of Memes</h3>
+              <p>A deep learning-based sentiment analysis tool for memes that detects emotional tone (positive, negative, neutral) by analyzing both image and text content. Built for social media insights, content …</p>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Multimodal</span>
+                <span class="tag">Deep Learning</span>
+              </div>
+              <a class="card-link" href="https://github.com/Shubhayu2004/Sentimental-Analysis-of-memes" target="_blank" rel="noopener">View repo →</a>
+            </div>
+          </article>
+          <article class="project-card project-card--featured">
+            <div class="project-card__thumb project-card__thumb--finsight halftone">
+              <img class="project-card__img" alt="Financial report insights — stock image" loading="lazy"
+                src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=70"
+                onerror="this.style.display='none';" />
+            </div>
+            <div class="project-card__body">
+              <h3>Finsight-AI</h3>
+              <p>Fine-tuned an open-source LLM to create an AI agent that extracts and summarizes key insights from company annual reports. Designed for financial analysis, due diligence, and quick data retrieval f</p>
+              <div class="tags">
+                <span class="tag">LLM</span>
+                <span class="tag">Finetuning</span>
+                <span class="tag">Agents</span>
+              </div>
+              <a class="card-link" href="https://github.com/Shubhayu2004/FinSight-Ai" target="_blank" rel="noopener">View repo →</a>
+            </div>
+          </article>
+          <article class="project-card project-card--featured">
+            <div class="project-card__thumb project-card__thumb--newsbias halftone">
+              <img class="project-card__img" alt="News bias detection — stock image" loading="lazy"
+                src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1600&q=70"
+                onerror="this.style.display='none';" />
+            </div>
+            <div class="project-card__body">
+              <h3>News-Bias-Detector</h3>
+              <p>machine learning pipeline to detect political bias (left, center, right) in Indian news articles. Uses NLP techniques and labeled datasets to classify the ideological leaning of news content</p>
+              <div class="tags">
+                <span class="tag">NLP</span>
+                <span class="tag">Classification</span>
+                <span class="tag">India</span>
+              </div>
+              <a class="card-link" href="https://github.com/Shubhayu2004/News-Bias-Detector" target="_blank" rel="noopener">View repo →</a>
+            </div>
+          </article>
+          <article class="project-card project-card--featured">
+            <div class="project-card__thumb project-card__thumb--crypto halftone">
+              <img class="project-card__img" alt="Security and cryptography — stock image" loading="lazy"
+                src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1600&q=70"
+                onerror="this.style.display='none';" />
+            </div>
+            <div class="project-card__body">
+              <h3>Adversarial Neural Cryptography</h3>
+              <p>This repository implements and extends concepts from \"Learning to Protect Communications with Adversarial Neural Cryptography\" by Martín Abadi &amp; David G. Andersen. It explores neural network-based …</p>
+              <div class="tags">
+                <span class="tag">Research</span>
+                <span class="tag">Adversarial</span>
+                <span class="tag">Crypto</span>
+              </div>
+              <a class="card-link" href="https://github.com/Shubhayu2004/adv_neural_crypto" target="_blank" rel="noopener">View repo →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section--about" id="about">
+      <div class="section__inner">
+        <header class="section__header">
+          <span class="section__label">// About</span>
+          <h2 class="section__title">A cup of coffee and a laptop is all what I need.</h2>
+        </header>
+
+        <div class="about-grid" id="about-me">
+          <article class="about-card about-card--dark">
+            <h3 class="about-card__title">Shubhayu Sarkar</h3>
+            <p class="about-card__meta">AI/ML Engineer · India</p>
+            <p class="about-card__text">
+              I build applied ML systems that feel usable: multimodal sentiment analysis, news-bias classification,
+              LLM agents for finance, and security research experiments. I care about clean pipelines, real-world constraints,
+              and brutalist clarity.
+            </p>
+            <div class="about-pills">
+              <span class="pill">ML Systems</span>
+              <span class="pill">NLP</span>
+              <span class="pill">Multimodal</span>
+              <span class="pill">LLM Agents</span>
+              <span class="pill">Research</span>
+            </div>
+            <div class="about-stats">
+              <div class="mini-stat">
+                <span class="mini-stat__value">32</span>
+                <span class="mini-stat__label">Repos</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat__value">8</span>
+                <span class="mini-stat__label">Stars</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat__value">2026</span>
+                <span class="mini-stat__label">Active</span>
+              </div>
+            </div>
+            <a class="card-link card-link--dark" href="https://github.com/Shubhayu2004" target="_blank" rel="noopener">Open GitHub →</a>
+          </article>
+
+          <article class="about-card about-card--light">
+            <h3 class="about-card__title">Core Skills</h3>
+
+            <div class="skills-compact">
+              <div class="skill-chip-row">
+                <span class="skill-chip">Python</span>
+                <span class="skill-chip">Java</span>
+                <span class="skill-chip">JavaScript</span>
+                <span class="skill-chip">C++</span>
+                <span class="skill-chip">SQL</span>
+                <span class="skill-chip">HTML/CSS</span>
+              </div>
+              <div class="skill-chip-row">
+                <span class="skill-chip skill-chip--accent">TensorFlow</span>
+                <span class="skill-chip skill-chip--accent">PyTorch</span>
+                <span class="skill-chip skill-chip--accent">Scikit-learn</span>
+                <span class="skill-chip skill-chip--accent">Transformers</span>
+                <span class="skill-chip skill-chip--accent">OpenCV</span>
+                <span class="skill-chip skill-chip--accent">Docker</span>
+                <span class="skill-chip skill-chip--accent">Git</span>
+              </div>
+            </div>
+
+            <div class="about-divider"></div>
+
+            <div class="about-checks">
+              <div><span class="check">✓</span> Classification &amp; forecasting pipelines</div>
+              <div><span class="check">✓</span> Multimodal models (image + text)</div>
+              <div><span class="check">✓</span> Retrieval + summarization for documents</div>
+              <div><span class="check">✓</span> Reproducible experiments &amp; clean repos</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works -->
+    <section class="section" id="works">
+      <div class="section__inner">
+        <h2 class="works-title">Works</h2>
+        <div class="works-grid">
+          <article class="work-card">
+            <div class="work-card__preview work-card__preview--meme halftone">
+              <img class="work-card__img" alt="Meme sentiment analysis — stock image" loading="lazy"
+                src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=70"
+                onerror="this.style.display='none';" />
+            </div>
+            <h4>Sentiment Analysis of Memes</h4>
+            <p>Multimodal deep learning to detect positive/negative/neutral tone by analyzing both image and text.</p>
+            <div class="tags"><span class="tag">Multimodal</span><span class="tag">Deep Learning</span></div>
+            <a class="card-link card-link--light" href="https://github.com/Shubhayu2004/Sentimental-Analysis-of-memes" target="_blank" rel="noopener">View repo →</a>
+          </article>
+          <article class="work-card">
+            <div class="work-card__preview work-card__preview--fins halftone">
+              <img class="work-card__img" alt="Financial AI agent — stock image" loading="lazy"
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=70"
+                onerror="this.style.display='none';" />
+            </div>
+            <h4>Finsight-AI</h4>
+            <p>Fine-tuned an open-source LLM agent to extract and summarize insights from annual reports for due diligence.</p>
+            <div class="tags"><span class="tag">LLM</span><span class="tag">Agents</span></div>
+            <a class="card-link card-link--light" href="https://github.com/Shubhayu2004/FinSight-Ai" target="_blank" rel="noopener">View repo →</a>
+          </article>
+          <article class="work-card">
+            <div class="work-card__preview work-card__preview--supply halftone">
+              <img class="work-card__img" alt="Supply chain system — stock image" loading="lazy"
+                src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=70"
+                onerror="this.style.display='none';" />
+            </div>
+            <h4>Supply Chain Management</h4>
+            <p>End-to-end system to track, manage, and optimize flow of goods, information, and resources across the network.</p>
+            <div class="tags"><span class="tag">Full-Stack</span><span class="tag">Inventory</span></div>
+            <a class="card-link card-link--light" href="https://github.com/Shubhayu2004/Supply-chain" target="_blank" rel="noopener">View repo →</a>
+          </article>
+          <article class="work-card">
+            <div class="work-card__preview work-card__preview--crypto halftone">
+              <img class="work-card__img" alt="Neural cryptography — stock image" loading="lazy"
+                src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=70"
+                onerror="this.style.display='none';" />
+            </div>
+            <h4>Adversarial Neural Cryptography</h4>
+            <p>Explores neural network-based cryptography inspired by Abadi &amp; Andersen's adversarial learning approach.</p>
+            <div class="tags"><span class="tag">Adversarial</span><span class="tag">Research</span></div>
+            <a class="card-link card-link--light" href="https://github.com/Shubhayu2004/adv_neural_crypto" target="_blank" rel="noopener">View repo →</a>
+          </article>
+          <article class="work-card">
+            <div class="work-card__preview work-card__preview--bias halftone">
+              <img class="work-card__img" alt="News bias detection — stock image" loading="lazy"
+                src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=70"
+                onerror="this.style.display='none';" />
+            </div>
+            <h4>News-Bias-Detector</h4>
+            <p>ML pipeline to classify Indian news bias (left/center/right) using NLP and labeled datasets.</p>
+            <div class="tags"><span class="tag">NLP</span><span class="tag">Classification</span></div>
+            <a class="card-link card-link--light" href="https://github.com/Shubhayu2004/News-Bias-Detector" target="_blank" rel="noopener">View repo →</a>
+          </article>
+          <article class="work-card">
+            <div class="work-card__preview work-card__preview--rag halftone">
+              <img class="work-card__img" alt="RAG over documents — stock image" loading="lazy"
+                src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1200&q=70"
+                onerror="this.style.display='none';" />
+            </div>
+            <h4>Interview Question Generator</h4>
+            <p>Generates tailored interview questions to help practice and prepare for technical interviews.</p>
+            <div class="tags"><span class="tag">Java</span><span class="tag">NLP</span></div>
+            <a class="card-link card-link--light" href="https://github.com/Shubhayu2004/Interview-Question-Generator" target="_blank" rel="noopener">View repo →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Skills -->
+    <section class="section section--experience" id="experience">
+      <div class="section__inner section__inner--split">
+        <div class="timeline" id="experience-timeline">
+          <span class="section__label">// Experience</span>
+          <h2 class="section__title">Timeline</h2>
+          <div class="timeline__track">
+            <article class="timeline__item">
+              <time>May 2026 — Present</time>
+              <h3>Research Intern (RAG Systems & LLM's)</h3>
+              <p class="timeline__org">VECC</p>
+              <ul class="timeline__bullets">
+                <li>Building retrieval-augmented generation (RAG) systems for domain documents.</li>
+                <li>Working on chunking, embedding, retrieval, and evaluation for grounded answers.</li>
+              </ul>
+            </article>
+            <article class="timeline__item">
+              <time>2026- Present</time>
+              <h3>President</h3>
+              <p class="timeline__org">Euphony - The Musical society of IIEST Shibpur</p>
+              <ul class="timeline__bullets">
+                <li>Led cultural fest coordination; managed cross-functional execution and timelines.</li>
+                <li>Worked with teams to keep operations smooth under tight live-event constraints.</li>
+                <li>Organized various cultural events and workshops.</li>
+                <li>Managed the budget and resources for the events.</li>
+                <li>Managed the team and the events.</li>
+                <li>Managed the communication with the team and the events.</li>
+              </ul>
+            </article>
+            <article class="timeline__item">
+              <time>2026</time>
+              <h3>Joint Secretary</h3>
+              <p class="timeline__org">Rebeca 85th , The annual cultural fest of IIEST Shibpur</p>
+              <ul class="timeline__bullets">
+                <li>Handled stage production workflows and live technical coordination.</li>
+                <li>Supported AV systems and event run-of-show operations.</li>
+                <li>Managed the budget and resources for the events.</li>
+                <li>Managed the team and the events.</li>
+                <li>Managed the communication with the team and the events.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+        <div class="skills" id="skills">
+          <span class="section__label">// Skills</span>
+          <h2 class="section__title">Stack</h2>
+          <div class="skills__group">
+            <h3 class="skills__category">Languages</h3>
+            <div class="skill-bar" data-level="95"><span>Python</span><div class="skill-bar__track"><div class="skill-bar__fill"></div></div></div>
+            <div class="skill-bar" data-level="80"><span>C++</span><div class="skill-bar__track"><div class="skill-bar__fill"></div></div></div>
+            <div class="skill-bar" data-level="75"><span>JavaScript</span><div class="skill-bar__track"><div class="skill-bar__fill"></div></div></div>
+            <div class="skill-bar" data-level="70"><span>SQL</span><div class="skill-bar__track"><div class="skill-bar__fill"></div></div></div>
+          </div>
+          <div class="skills__group">
+            <h3 class="skills__category">Technologies</h3>
+            <div class="skill-bar" data-level="90"><span>TensorFlow</span><div class="skill-bar__track"><div class="skill-bar__fill"></div></div></div>
+            <div class="skill-bar" data-level="85"><span>PyTorch</span><div class="skill-bar__track"><div class="skill-bar__fill"></div></div></div>
+            <div class="skill-bar" data-level="88"><span>Scikit-learn</span><div class="skill-bar__track"><div class="skill-bar__fill"></div></div></div>
+            <div class="skill-bar" data-level="82"><span>Docker</span><div class="skill-bar__track"><div class="skill-bar__fill"></div></div></div>
+            <div class="skill-bar" data-level="78"><span>Git</span><div class="skill-bar__track"><div class="skill-bar__fill"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub Stats -->
+    <section class="section section--github" id="github">
+      <div class="section__inner">
+        <span class="section__label">// GitHub Activity</span>
+        <div class="github-panel">
+          <div class="github-stats">
+            <div class="stat-card">
+              <span class="stat-card__value" data-count="1200">0</span>
+              <span class="stat-card__suffix">+</span>
+              <span class="stat-card__label">Total Contributions</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value" data-count="50">0</span>
+              <span class="stat-card__suffix">+</span>
+              <span class="stat-card__label">Stars Earned</span>
+            </div>
+            <div class="stat-card stat-card--highlight">
+              <span class="stat-card__lang">Python</span>
+              <span class="stat-card__label">Top Language</span>
+            </div>
+          </div>
+          <div class="contribution-heatmap" aria-label="GitHub contribution heatmap">
+            <div class="contribution-heatmap__grid" id="heatmap"></div>
+            <div class="contribution-heatmap__legend">
+              <span>Less</span>
+              <span class="level-0"></span>
+              <span class="level-1"></span>
+              <span class="level-2"></span>
+              <span class="level-3"></span>
+              <span class="level-4"></span>
+              <span>More</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="footer__bar"></div>
+    <div class="footer__inner">
+      <p class="footer__copy">© 2025 Shubhayu Sarkar · Built with brutalist love</p>
+      <div class="footer__links">
+        <a href="https://github.com/Shubhayu2004" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/shubhayu-sarkar-6b3811285/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:shubhayusarkar2004@gmail.com">Email</a>
+      </div>
+      <a href="presentation.html" class="footer__presentation">View Design System →</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

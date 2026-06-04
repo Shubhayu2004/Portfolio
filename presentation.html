@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio UI/UX Presentation — Shubhayu Sarkar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/presentation.css" />
+</head>
+<body class="presentation">
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="presentation__header">
+    <div>
+      <h1>Portfolio UI</h1>
+      <p>Modern Retro-Brutalist Design System · Shubhayu Sarkar</p>
+    </div>
+    <a href="index.html" class="presentation__live">Open Live Site →</a>
+  </header>
+
+  <!-- Device Previews -->
+  <section class="devices">
+    <div class="device device--desktop">
+      <div class="device__label">
+        <span class="device__name">Desktop</span>
+        <span class="device__size">1440 × 900</span>
+      </div>
+      <div class="device__frame device__frame--desktop">
+        <iframe src="index.html" title="Desktop portfolio preview" loading="lazy"></iframe>
+      </div>
+    </div>
+
+    <div class="device device--tablet">
+      <div class="device__label">
+        <span class="device__name">Tablet</span>
+        <span class="device__size">768 × 1024</span>
+      </div>
+      <div class="device__frame device__frame--tablet">
+        <iframe src="index.html" title="Tablet portfolio preview" loading="lazy"></iframe>
+      </div>
+    </div>
+
+    <div class="device device--mobile">
+      <div class="device__label">
+        <span class="device__name">Mobile</span>
+        <span class="device__size">375 × 812</span>
+      </div>
+      <div class="device__frame device__frame--mobile">
+        <iframe src="index.html" title="Mobile portfolio preview" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume + Assets Row -->
+  <section class="presentation__row">
+    <div class="resume-mockup">
+      <h2 class="panel-title">Resume Redesign</h2>
+      <article class="resume">
+        <header class="resume__header">
+          <div class="resume__photo halftone"></div>
+          <div class="resume__intro">
+            <h3>Shubhayu Sarkar</h3>
+            <p class="resume__role">AI/ML Engineer</p>
+            <div class="resume__contact">
+              <span>📍 Kolkata, India</span>
+              <span>✉ hello@shubhayu.dev</span>
+              <span>📱 +91 XXXXX XXXXX</span>
+              <span>🔗 github.com/shubhayu</span>
+              <span>🔗 linkedin.com/in/shubhayu</span>
+            </div>
+          </div>
+        </header>
+        <div class="resume__body">
+          <section>
+            <h4>Education</h4>
+            <p><strong>B.Tech Computer Science</strong> — Techno Main Salt Lake · 2022–2026</p>
+          </section>
+          <section>
+            <h4>Experience</h4>
+            <ul>
+              <li><strong>Euphony Coordinator</strong> · Techno Main · 2024–Present</li>
+              <li><strong>Production Team</strong> · Tech Fest · 2023–2024</li>
+              <li><strong>R&amp;D — Personal Projects</strong> · 2022–Present</li>
+            </ul>
+          </section>
+          <section class="resume__skills">
+            <h4>Skills</h4>
+            <div class="resume__skill-row"><span>Python</span><div class="bar"><div style="width:95%"></div></div></div>
+            <div class="resume__skill-row"><span>TensorFlow</span><div class="bar"><div style="width:90%"></div></div></div>
+            <div class="resume__skill-row"><span>PyTorch</span><div class="bar"><div style="width:85%"></div></div></div>
+          </section>
+          <section>
+            <h4>Projects</h4>
+            <ul>
+              <li>Political Bias Detection — NLP sentiment lexicon system</li>
+              <li>Forest Fire Prediction — ERA5, VIIRS, DEM geospatial ML</li>
+              <li>Real-Time Stock Prediction — LSTM + XGBoost ensemble</li>
+              <li>Jarvis AI Assistant — Voice-controlled autonomous agent</li>
+            </ul>
+          </section>
+          <section>
+            <h4>Achievements</h4>
+            <ul>
+              <li>1.2k+ GitHub contributions · 50+ stars earned</li>
+              <li>Led 50+ member cultural fest coordination team</li>
+            </ul>
+          </section>
+        </div>
+        <footer class="resume__footer">
+          <p>Let's build something intelligent together</p>
+          <span class="resume__pixel-face" aria-hidden="true">◠‿◠</span>
+        </footer>
+      </article>
+    </div>
+
+    <div class="assets-panel">
+      <h2 class="panel-title">Assets</h2>
+
+      <div class="assets-grid">
+        <div class="asset-block">
+          <h5>Colors</h5>
+          <div class="swatches">
+            <div class="swatch" style="--c:#ebe3d5"><span>Beige</span><code>#EBE3D5</code></div>
+            <div class="swatch" style="--c:#f59334"><span>Orange</span><code>#F59334</code></div>
+            <div class="swatch" style="--c:#111111"><span>Black</span><code>#111111</code></div>
+            <div class="swatch" style="--c:#1e1e1e"><span>Dark Grey</span><code>#1E1E1E</code></div>
+          </div>
+        </div>
+
+        <div class="asset-block">
+          <h5>Typography</h5>
+          <p class="type-sample type-sample--pixel">Press Start 2P</p>
+          <p class="type-sample type-sample--sans">Space Grotesk — The quick brown fox</p>
+        </div>
+
+        <div class="asset-block">
+          <h5>Buttons</h5>
+          <div class="btn-samples">
+            <button class="btn btn--primary">Primary</button>
+            <button class="btn btn--secondary">Secondary</button>
+            <button class="icon-btn" aria-label="GitHub"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.36-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A8.34 8.34 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></button>
+          </div>
+        </div>
+
+        <div class="asset-block">
+          <h5>Textures</h5>
+          <div class="texture-samples">
+            <div class="texture texture--grain"></div>
+            <div class="texture texture--halftone"></div>
+            <div class="texture texture--grid"></div>
+            <div class="texture texture--paper"></div>
+          </div>
+        </div>
+
+        <div class="asset-block">
+          <h5>UI Elements</h5>
+          <div class="ui-samples">
+            <label class="radio-sample"><input type="radio" checked /> Option A</label>
+            <label class="check-sample"><input type="checkbox" checked /> Enabled</label>
+            <div class="progress-sample"><div style="width:72%"></div></div>
+          </div>
+        </div>
+
+        <div class="asset-block asset-block--wide">
+          <h5>Pixel Illustrations</h5>
+          <div class="pixel-icons">
+            <span title="Monitor">🖥</span>
+            <span title="Code">{ }</span>
+            <span title="AI">🧠</span>
+            <span title="Satellite">📡</span>
+            <span title="Growth">📈</span>
+            <span title="Robot">🤖</span>
+            <span title="Fire">🔥</span>
+            <span title="Data">📊</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="presentation__footer">
+    <p>© 2025 Shubhayu Sarkar · Retro-Brutalist Portfolio Design</p>
+  </footer>
+</body>
+</html>
